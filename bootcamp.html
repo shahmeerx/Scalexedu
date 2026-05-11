@@ -1,0 +1,382 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Bootcamps | ScaleX Shahmeer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#b72114",
+                        "tertiary-container": "#0071e8",
+                        "primary-fixed": "#ffdad4",
+                        "surface-tint": "#c00100",
+                        "inverse-surface": "#2f3131",
+                        "secondary-fixed-dim": "#ffb4a8",
+                        "surface": "#f9f9f9",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#0059ba",
+                        "on-primary-fixed": "#410000",
+                        "surface-container-low": "#f3f3f4",
+                        "on-error": "#ffffff",
+                        "secondary-container": "#ff5541",
+                        "inverse-on-surface": "#f0f1f1",
+                        "outline": "#956d67",
+                        "primary-fixed-dim": "#ffb4a8",
+                        "tertiary-fixed": "#d7e2ff",
+                        "on-surface-variant": "#603e39",
+                        "error": "#ba1a1a",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#eeeeee",
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#ebbbb4",
+                        "primary": "#bc0100",
+                        "on-tertiary-fixed": "#001a40",
+                        "background": "#f9f9f9",
+                        "on-background": "#1a1c1c",
+                        "surface-variant": "#e2e2e2",
+                        "primary-container": "#eb0000",
+                        "on-tertiary-container": "#fefcff",
+                        "on-primary-container": "#fffbff",
+                        "secondary-fixed": "#ffdad4",
+                        "on-secondary-fixed-variant": "#930100",
+                        "inverse-primary": "#ffb4a8",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#e8e8e8",
+                        "on-surface": "#1a1c1c",
+                        "on-primary-fixed-variant": "#930100",
+                        "tertiary-fixed-dim": "#acc7ff",
+                        "on-secondary-container": "#5c0000",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-dim": "#dadada",
+                        "on-tertiary-fixed-variant": "#004491",
+                        "on-secondary-fixed": "#410000",
+                        "surface-bright": "#f9f9f9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-glass {
+            backdrop-filter: blur(20px);
+            background: rgba(255, 255, 255, 0.8);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #bc0100 0%, #eb0000 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(26,28,28,0.04)]">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 py-4">
+<span class="text-2xl font-black tracking-tighter text-red-700 dark:text-red-500">ScaleX Shahmeer</span>
+<div class="hidden md:flex items-center space-x-8 font-['Manrope'] font-medium tracking-tight">
+<a class="text-neutral-600 dark:text-neutral-400 hover:text-red-700 dark:hover:text-red-400 transition-colors" href="index.html">Home</a>
+<a class="text-neutral-600 dark:text-neutral-400 hover:text-red-700 dark:hover:text-red-400 transition-colors" href="about.html">About</a>
+<a class="text-neutral-600 dark:text-neutral-400 hover:text-red-700 dark:hover:text-red-400 transition-colors" href="free-resources.html">Free Resources</a>
+<a class="text-red-700 dark:text-red-500 border-b-2 border-red-700 dark:border-red-500 pb-1" href="bootcamp.html">Bootcamps</a>
+<a class="text-neutral-600 dark:text-neutral-400 hover:text-red-700 dark:hover:text-red-400 transition-colors" href="contact.html">Contact</a>
+</div>
+<a class="bg-primary text-on-primary px-6 py-2.5 rounded-xl font-bold active:scale-95 duration-200 ease-in-out inline-block" href="https://wa.me/923437511997">
+                Join Bootcamp on WhatsApp
+            </a>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative overflow-hidden bg-surface py-16 md:py-24 px-8">
+<div class="max-w-7xl mx-auto text-center mb-16">
+<span class="inline-block px-4 py-1.5 mb-6 text-xs font-black tracking-[0.2em] uppercase bg-primary/10 text-primary rounded-full">Accelerated Programs</span>
+<h1 class="text-5xl md:text-7xl font-black tracking-tighter leading-tight text-on-surface mb-8">
+                        Our Strategic <span class="gradient-text">Bootcamps</span>
+</h1>
+<p class="text-lg text-on-surface-variant max-w-2xl mx-auto mb-10 leading-relaxed font-medium">
+                        Choose your path to mastery. From absolute fundamentals to professional execution, our bootcamps are architected for structural precision in the crypto markets.
+                    </p>
+</div>
+<!-- Courses Grid -->
+<div class="max-w-7xl mx-auto grid lg:grid-cols-3 gap-8 px-4 pb-24">
+<!-- Course 1: Zero to Chart Reader -->
+<div class="group bg-surface-container-lowest border border-outline-variant/30 rounded-2xl overflow-hidden flex flex-col hover:shadow-2xl transition-all duration-500">
+<div class="p-8 flex-grow">
+<div class="flex justify-between items-start mb-6">
+<div class="w-12 h-12 bg-primary/5 rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="auto_graph">auto_graph</span>
+</div>
+<span class="text-xs font-black tracking-widest uppercase text-primary">7 Days</span>
+</div>
+<h3 class="text-2xl font-black tracking-tight mb-4">Zero to Chart Reader – 7 Day Crypto Bootcamp</h3>
+<p class="text-on-surface-variant italic text-sm mb-8 border-l-4 border-primary/20 pl-4">"Agar tum chart dekh ke confuse ho jate ho, ye 7 din tumhari clarity fix kar denge."</p>
+<div class="space-y-4 mb-8">
+<h4 class="text-xs font-black tracking-widest uppercase text-on-surface">Kya Seekhoge</h4>
+<ul class="space-y-3">
+<li class="flex items-start gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+<span class="">Crypto basics (market kaise move karta hai)</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+<span class="">Binance account use karna</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+<span class="">Candlestick samajhna (real meaning, ratta nahi)</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+<span class="">Support / Resistance (simple aur practical)</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+<span class="">Basic RSI use</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+<span class="">Entry/Exit ka basic idea</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+<span class="">Risk management intro</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="p-8 pt-0 mt-auto">
+<div class="flex items-baseline gap-2 mb-6"><span class="text-3xl font-black tracking-tighter">3,000 – 5,000 PKR</span><span class="text-sm font-bold opacity-60"> ~$11 – $18 USD</span></div>
+<a class="block w-full text-center bg-primary text-on-primary py-4 rounded-xl font-bold hover:shadow-lg transition-all active:scale-95" href="https://wa.me/923437511997">Join on WhatsApp</a>
+</div>
+</div>
+<!-- Course 2 Placeholder -->
+<div class="group bg-surface-container-lowest border border-outline-variant/30 rounded-2xl overflow-hidden flex flex-col hover:shadow-2xl transition-all duration-500">
+<div class="p-8 flex-grow">
+<div class="flex justify-between items-start mb-6">
+<div class="w-12 h-12 bg-primary/5 rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="trending_up">trending_up</span>
+</div>
+<span class="text-xs font-black tracking-widest uppercase text-primary">12 DAYS</span>
+</div>
+<h3 class="text-2xl font-black tracking-tight mb-4">Smart Trader System – 12 Day Bootcamp</h3>
+<p class="text-on-surface-variant italic text-sm mb-8 border-l-4 border-primary/20 pl-4">"Yaha se tum guess nahi, logic se trade lena start karoge."</p>
+<div class="space-y-4 mb-8">
+<h4 class="text-xs font-black tracking-widest uppercase text-on-surface">Kya Seekhoge</h4>
+<ul class="space-y-3">
+<li class="flex items-start gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+<span class="">Strong chart reading (trend + structure)</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+<span class="">Support/Resistance deep understanding</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+<span class="">RSI + Moving Average combo</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+<span class="">Entry confirmation system (step-by-step)</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+<span class="">Stop loss ka proper use</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+<span class="">Position sizing (kitna paisa lagana hai)</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+<span class="">Live chart examples</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="p-8 pt-0 mt-auto">
+<div class="flex items-baseline gap-2 mb-6"><span class="text-3xl font-black tracking-tighter">7,000 – 12,000 PKR</span><span class="text-sm font-bold opacity-60"> ~$25 – $43 USD</span></div>
+<a class="block w-full text-center bg-primary text-on-primary py-4 rounded-xl font-bold hover:shadow-lg transition-all active:scale-95" href="https://wa.me/923437511997">Join on WhatsApp</a>
+</div>
+</div>
+<!-- Course 3 Placeholder -->
+<div class="group bg-surface-container-lowest border border-outline-variant/30 rounded-2xl overflow-hidden flex flex-col hover:shadow-2xl transition-all duration-500">
+<div class="p-8 flex-grow">
+<div class="flex justify-between items-start mb-6">
+<div class="w-12 h-12 bg-primary/5 rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="military_tech">military_tech</span>
+</div>
+<span class="text-xs font-black tracking-widest uppercase text-primary">16 DAYS</span>
+</div>
+<h3 class="text-2xl font-black tracking-tight mb-4">Elite Scalping Mentorship – 16 Days Intensive</h3>
+<p class="text-on-surface-variant italic text-sm mb-8 border-l-4 border-primary/20 pl-4">"Yaha tumhe strategy nahi, ek system milega jise tum repeat kar sakte ho."</p>
+<div class="space-y-4 mb-8">
+<h4 class="text-xs font-black tracking-widest uppercase text-on-surface">Kya Seekhoge</h4>
+<ul class="space-y-3">
+<li class="flex items-start gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+<span class="">Advanced price action (fake breakouts samajhna)</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+<span class="">Liquidity concept (market khel kaise khelta hai)</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+<span class="">Scalping strategy (fast entries &amp; exits)</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+<span class="">Daily live market breakdown</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+<span class="">Trading psychology (loss handle kaise karte hain)</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+<span class="">Apni personal strategy banana</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+<span class="">Real trade planning</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="p-8 pt-0 mt-auto">
+<div class="flex items-baseline gap-2 mb-6"><span class="text-3xl font-black tracking-tighter">15,000 – 25,000 PKR</span><span class="text-sm font-bold opacity-60"> ~$54 – $90 USD</span></div>
+<a class="block w-full text-center bg-primary text-on-primary py-4 rounded-xl font-bold hover:shadow-lg transition-all active:scale-95" href="https://wa.me/923437511997">Join on WhatsApp</a>
+</div>
+</div>
+</div><div class="max-w-3xl mx-auto text-center px-8 -mt-8 mb-16">
+<p class="text-primary font-black text-lg md:text-xl tracking-tight leading-relaxed mb-4">
+        "This course does not guarantee earnings, but it provides you with the skills to significantly improve your trading performance."
+    </p>
+<p class="text-white font-extrabold uppercase tracking-[0.4em] text-sm md:text-base bg-[#bc0100] px-6 py-4 rounded-full inline-block shadow-md animate-pulse">
+    🔥 Discounts available for newbies
+</p>
+</div>
+</section>
+<!-- Features Section -->
+<section class="bg-surface-container-low py-24 px-8">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
+<div class="w-full md:w-1/2">
+<h2 class="text-4xl md:text-6xl font-black tracking-tighter mb-8 leading-tight">
+                        Built for <br><span class="text-primary">Clarity &amp; Results.</span>
+</h2>
+<ul class="space-y-6">
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="check_circle">check_circle</span>
+<span class="font-semibold text-lg">Lifetime Access to Community</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="check_circle">check_circle</span>
+<span class="font-semibold text-lg">Live Q&amp;A Sessions</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="check_circle">check_circle</span>
+<span class="font-semibold text-lg">Exclusive Trading Templates</span>
+</li>
+</ul>
+</div>
+<div class="w-full md:w-1/2">
+<div class="bg-primary p-10 rounded-2xl text-on-primary shadow-2xl">
+<h3 class="text-3xl font-black tracking-tighter mb-4">Start Your Journey</h3>
+<p class="mb-8 opacity-90">Ready to fix your market clarity? Join the next cohort and learn the structural method that actually works.</p>
+<a class="block w-full text-center bg-white text-primary py-5 rounded-xl font-black text-xl hover:bg-neutral-50 transition-colors active:scale-95" href="https://wa.me/923437511997">Chat on WhatsApp (+923437511997)</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Social Ticker / Proof -->
+<section class="py-16 bg-surface overflow-hidden">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex items-center gap-12 whitespace-nowrap opacity-30 select-none">
+<span class="text-4xl font-black tracking-tighter uppercase">Twitter</span>
+<span class="text-4xl font-black tracking-tighter uppercase text-primary">LinkedIn</span>
+<span class="text-4xl font-black tracking-tighter uppercase">GitHub</span>
+<span class="text-4xl font-black tracking-tighter uppercase text-primary">Behance</span>
+<span class="text-4xl font-black tracking-tighter uppercase">Instagram</span>
+<span class="text-4xl font-black tracking-tighter uppercase text-primary">Dribbble</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-neutral-50 dark:bg-slate-950 w-full py-12">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto px-8">
+<div class="space-y-4">
+<span class="text-lg font-bold text-red-700 dark:text-red-500">ScaleX Shahmeer</span>
+<p class="text-neutral-500 dark:text-neutral-400 font-['Manrope'] text-sm leading-relaxed">&nbsp;DISCLAIMER: We are an Educational Platform/Teachers, We dont ask for investments and we are not financial advisors.
+            </p>
+</div>
+<div>
+<h4 class="text-sm uppercase tracking-widest font-bold mb-6 text-neutral-400">Navigation</h4>
+<ul class="space-y-3 font-['Manrope'] text-sm uppercase tracking-widest">
+<li class=""><a class="text-neutral-500 dark:text-neutral-400 hover:text-red-600 dark:hover:text-red-400 underline-offset-4 hover:underline" href="about.html">About</a></li>
+<li class=""><a class="text-neutral-500 dark:text-neutral-400 hover:text-red-600 dark:hover:text-red-400 underline-offset-4 hover:underline" href="bootcamp.html">Bootcamp</a></li>
+<li class=""><a class="text-neutral-500 dark:text-neutral-400 hover:text-red-600 dark:hover:text-red-400 underline-offset-4 hover:underline" href="free-resources.html">Free Resources</a></li>
+<li class=""><a class="text-neutral-500 dark:text-neutral-400 hover:text-red-600 dark:hover:text-red-400 underline-offset-4 hover:underline lowercase" href="mailto:dyorinquires@gmail.com">dyorinquires@gmail.com</a></li></ul>
+</div>
+<div>
+<h4 class="text-sm uppercase tracking-widest font-bold mb-6 text-neutral-400">Legal</h4>
+<ul class="space-y-3 font-['Manrope'] text-sm uppercase tracking-widest">
+<li class=""><a class="text-neutral-500 dark:text-neutral-400 hover:text-red-600 dark:hover:text-red-400 underline-offset-4 hover:underline" href="#">Privacy Policy</a></li>
+<li class=""><a class="text-neutral-500 dark:text-neutral-400 hover:text-red-600 dark:hover:text-red-400 underline-offset-4 hover:underline" href="#">Terms of Service</a></li>
+<li class=""><a class="text-neutral-500 dark:text-neutral-400 hover:text-red-600 dark:hover:text-red-400 underline-offset-4 hover:underline" href="#">Cookie Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-sm uppercase tracking-widest font-bold mb-6 text-neutral-400">Connect</h4>
+<div class="flex flex-wrap gap-4">
+<a 
+  class="w-10 h-10 bg-surface-container flex items-center justify-center rounded-full text-primary hover:bg-primary hover:text-white transition-all"
+  href="https://mail.google.com/mail/?view=cm&fs=1&to=dyorinquires@gmail.com&su=Hello&body=I%20want%20to%20contact%20you"
+  target="_blank"
+>
+  <span class="material-symbols-outlined text-sm">alternate_email</span>
+</a>
+<a class="w-10 h-10 bg-surface-container flex items-center justify-center rounded-full text-primary hover:bg-primary hover:text-white transition-all" href="https://www.instagram.com/shahmeer_cry?igsh=dHExaWY5YjVqOTMz" rel="noopener noreferrer" target="_blank">
+<svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+<a class="w-10 h-10 bg-surface-container flex items-center justify-center rounded-full text-primary hover:bg-primary hover:text-white transition-all" href="https://www.facebook.com/share/1CsMDXEL6H/" rel="noopener noreferrer" target="_blank">
+<svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"></path></svg>
+</a>
+<a class="w-10 h-10 bg-surface-container flex items-center justify-center rounded-full text-primary hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined text-sm">terminal</span>
+</a>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-12 pt-12 border-t border-neutral-200 dark:border-neutral-800 text-center">
+<p class="font-['Manrope'] text-xs uppercase tracking-widest text-neutral-400">© 2024 ScaleX Shahmeer.&nbsp;</p>
+</div>
+</footer>
+
+
+</body></html>
+

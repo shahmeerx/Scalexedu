@@ -1,0 +1,330 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#bc0100",
+                        "inverse-surface": "#2f3131",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#f9f9f9",
+                        "secondary": "#b72114",
+                        "surface-variant": "#e2e2e2",
+                        "on-tertiary-fixed": "#001a40",
+                        "on-error-container": "#93000a",
+                        "on-surface-variant": "#603e39",
+                        "on-primary-fixed-variant": "#930100",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-surface": "#1a1c1c",
+                        "outline": "#956d67",
+                        "secondary-fixed-dim": "#ffb4a8",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#acc7ff",
+                        "surface-container": "#eeeeee",
+                        "on-primary-fixed": "#410000",
+                        "tertiary": "#0059ba",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#5c0000",
+                        "secondary-fixed": "#ffdad4",
+                        "surface-container-low": "#f3f3f4",
+                        "surface-dim": "#dadada",
+                        "primary-fixed": "#ffdad4",
+                        "on-background": "#1a1c1c",
+                        "surface-bright": "#f9f9f9",
+                        "surface-tint": "#c00100",
+                        "inverse-on-surface": "#f0f1f1",
+                        "background": "#f9f9f9",
+                        "secondary-container": "#ff5541",
+                        "on-tertiary-fixed-variant": "#004491",
+                        "on-primary-container": "#fffbff",
+                        "surface-container-high": "#e8e8e8",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#fefcff",
+                        "inverse-primary": "#ffb4a8",
+                        "outline-variant": "#ebbbb4",
+                        "primary-container": "#eb0000",
+                        "on-secondary-fixed-variant": "#930100",
+                        "tertiary-container": "#0071e8",
+                        "on-secondary-fixed": "#410000",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed": "#d7e2ff",
+                        "on-error": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#ffb4a8"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .architect-header-overlap {
+            margin-bottom: -4rem;
+            position: relative;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary/20 selection:text-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(26,28,28,0.04)]">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+<div class="text-2xl font-black tracking-tighter text-zinc-900 dark:text-white uppercase font-manrope">
+                ScaleX Shahmeer
+            </div>
+<div class="hidden md:flex items-center gap-8 font-manrope font-medium tracking-tight">
+<a class="text-[#bc0100] font-bold border-b-2 border-[#bc0100] pb-1 transition-all duration-300" href="index.html">Home</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-[#bc0100] hover:opacity-80 transition-all duration-300" href="about.html">About</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-[#bc0100] hover:opacity-80 transition-all duration-300" href="free-resources.html">Free Resources</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-[#bc0100] hover:opacity-80 transition-all duration-300" href="bootcamp.html">Bootcamp</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-[#bc0100] hover:opacity-80 transition-all duration-300" href="contact.html">Contact</a>
+</div>
+<a class="bg-primary text-on-primary px-6 py-3 rounded-xl font-bold active:scale-95 transition-all duration-300 hover:opacity-90" href="https://wa.me/923437511997">Join Bootcamp on WhatsApp +923437511997</a>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section: The Architect Header -->
+<section class="relative min-h-[921px] flex items-center overflow-hidden bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-8 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-6 z-20">
+<span class="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary font-bold text-xs tracking-widest uppercase mb-6">
+                         Trading
+                    </span>
+<h1 class="text-6xl md:text-8xl font-extrabold tracking-tighter text-on-surface leading-[0.9] mb-8">
+                        Stop Losing Money <br>
+<span class="text-primary italic">in Crypto</span>
+</h1>
+<p class="text-xl md:text-2xl text-on-surface-variant font-medium leading-relaxed max-w-xl mb-10">
+                        3 years of real experience, no fake profits, only practical strategies. Learn Real Trading from a professional perspective.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<a class="px-8 py-5 bg-primary text-on-primary rounded-xl font-bold text-lg flex items-center gap-3 shadow-xl hover:translate-y-[-2px] transition-all bg-gradient-to-br from-primary to-primary-container" href="https://wa.me/923437511997">
+                            Join Bootcamp on WhatsApp
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="lg:col-span-6 relative z-10">
+<div class="relative w-full rounded-2xl overflow-hidden shadow-2xl h-auto border border-zinc-200/50 bg-white">
+<img alt="Professional Trading Setup" class="w-full h-full object-cover" data-alt="Modern professional trading desk with multiple monitors displaying complex financial charts and candlesticks in a clean minimalist office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_xYIqzB6Luuzp5F9M3bfoaE1TXqLPgK9ik0nb7mfsiPX7Yrg50HAIsR6ScxsEW36kr6zX53e8ADmCwlYgGolMWaYaJ7IDao9t7djGOdHx2hZc2xcUPUlzFM7saFMqRDg9xmjJeXM2_hGvLcqdTu5HbQNhj5Qek7H3dZ2l2abnzqRzxVNNH-eUYy2Mt0dCZGvcJT374Sc7JYi-rj1R7T0w49qmuq1x8ASsQcgGTgS82CLRrO0kmWskZCmWOdzWKvLA3bIUATHiRG4">
+</div>
+<!-- Kinetic Glass Card Overlay -->
+<div class="absolute -bottom-6 -left-6 md:-left-8 p-8 bg-white/80 backdrop-blur-2xl rounded-xl border border-white/20 shadow-2xl max-w-xs z-30" style="box-shadow: 0 25px 50px -12px rgba(188, 1, 0, 0.1);">
+<div class="flex items-center gap-4 mb-4">
+<div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-white">
+<span class="material-symbols-outlined" data-weight="fill">verified</span>
+</div>
+<div>
+<p class="font-black text-xl leading-none">3+ Years</p>
+<p class="text-xs uppercase tracking-widest text-on-surface-variant opacity-70">Market Tenure</p>
+</div>
+</div>
+<p class="text-sm font-medium text-on-surface-variant italic">"We don't teach signals, we teach market mechanics."</p>
+</div>
+<!-- Architectural Lines -->
+<div class="absolute -top-10 -right-10 w-40 h-40 border-t border-r border-primary/20 pointer-events-none z-10 hidden md:block"></div>
+<div class="absolute -bottom-12 -left-16 w-64 h-[1px] bg-gradient-to-r from-transparent via-primary/30 to-transparent pointer-events-none z-10 hidden md:block"></div>
+<div class="absolute top-1/4 -right-4 w-[1px] h-32 bg-gradient-to-b from-transparent via-zinc-300 to-transparent pointer-events-none z-10 hidden md:block"></div>
+<div class="absolute -bottom-8 left-0 w-20 h-20 border-b border-l border-zinc-300/50 pointer-events-none z-10 hidden md:block"></div>
+</div>
+</div>
+<!-- Abstract background shape -->
+<div class="absolute top-0 right-0 w-1/3 h-full bg-surface-container-low -skew-x-12 translate-x-32 z-0 pointer-events-none"><div class="absolute inset-0 opacity-[0.03]" style="background-image: radial-gradient(#bc0100 0.5px, transparent 0.5px); background-size: 24px 24px;"></div></div>
+</section>
+<!-- Value Section: Bento Grid -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div>
+<h2 class="text-label-md text-primary font-bold tracking-[0.2em] uppercase mb-4">Why ScaleX</h2>
+<p class="text-4xl md:text-5xl font-extrabold tracking-tight">The Architect's Edge</p>
+</div>
+<p class="max-w-md text-on-surface-variant text-lg">
+                        Our curriculum is built on surgical precision and real-world results, designed for those tired of the "get rich quick" noise.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Value 1 -->
+<div class="group p-10 bg-surface-container-lowest rounded-xl hover:shadow-[0_20px_40px_rgba(26,28,28,0.04)] transition-all duration-500 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-2 h-full bg-primary scale-y-0 group-hover:scale-y-100 transition-transform origin-top"></div>
+<span class="material-symbols-outlined text-5xl text-primary mb-8" style="font-variation-settings: &quot;FILL&quot; 0;">translate</span>
+<h3 class="text-2xl font-bold mb-4">Beginner friendly</h3>
+<p class="text-on-surface-variant leading-relaxed mb-4">Comprehensive training delivered in both <span class="font-bold text-on-surface">Urdu + English</span> to ensure no student is left behind.</p>
+<div class="h-1 w-12 bg-primary/20 group-hover:w-full transition-all duration-500"></div>
+</div>
+<!-- Value 2 -->
+<div class="group p-10 bg-surface-container-lowest rounded-xl hover:shadow-[0_20px_40px_rgba(26,28,28,0.04)] transition-all duration-500 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-2 h-full bg-primary scale-y-0 group-hover:scale-y-100 transition-transform origin-top"></div>
+<span class="material-symbols-outlined text-5xl text-primary mb-8" style="font-variation-settings: &quot;FILL&quot; 1;">security</span>
+<h3 class="text-2xl font-bold mb-4">No fake signals</h3>
+<p class="text-on-surface-variant leading-relaxed mb-4">We strictly forbid the "signal culture." You learn to analyze the market independently using proven methodologies.</p>
+<div class="h-1 w-12 bg-primary/20 group-hover:w-full transition-all duration-500"></div>
+</div>
+<!-- Value 3 -->
+<div class="group p-10 bg-surface-container-lowest rounded-xl hover:shadow-[0_20px_40px_rgba(26,28,28,0.04)] transition-all duration-500 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-2 h-full bg-primary scale-y-0 group-hover:scale-y-100 transition-transform origin-top"></div>
+<span class="material-symbols-outlined text-5xl text-primary mb-8" style="font-variation-settings: &quot;FILL&quot; 0;">monitoring</span>
+<h3 class="text-2xl font-bold mb-4">Real market experience</h3>
+<p class="text-on-surface-variant leading-relaxed mb-4">Direct insights from 3+ years of active trading. We show you the losses as well as the wins to keep it real.</p>
+<div class="h-1 w-12 bg-primary/20 group-hover:w-full transition-all duration-500"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Dynamic Content Section -->
+<section class="py-24 bg-surface-container-low overflow-hidden">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="relative">
+<div class="relative z-10 rounded-2xl overflow-hidden shadow-2xl transform rotate-2 group hover:rotate-0 transition-transform duration-700">
+<img alt="Live Trading Analysis" class="w-full h-auto" data-alt="Macro shot of a laptop screen displaying a Bitcoin price chart with Fibonacci retracement levels and technical indicators in a soft lit room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-46OQwSHQXupIc2SiYCY4MFaCsHUrTa1nnXAJ-NGk82hu4ENLelxjv9Tq9vgSjQXsL1zNUrYeregUMqT5_ru_woXmVALfsDSEVII3elzol-zBcqcOzDG_MXwhrsRnZD-fqjogFozUn4YXYM4NqjCbCr6A3HiHGIqkkw_EuheIhk82JwAYOlsDgjkIkZvLG47oj_8kQMaleodgnMXx5sZAqFwCkGWCWoHrmq3yadCDBxmWXKmO_AkZ8Y9HYFAM6wuoikiofxXEw9Y">
+</div>
+<div class="absolute -top-10 -right-10 w-64 h-64 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-10 -left-10 w-64 h-64 bg-tertiary/5 rounded-full blur-3xl"></div>
+</div>
+<div class="flex flex-col">
+<h2 class="text-5xl font-extrabold tracking-tighter leading-tight mb-8">
+                            Master the&nbsp; Flow of Financial Markets.
+                        </h2>
+<ul class="space-y-6 mb-12">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<div>
+<p class="font-bold text-xl">Advanced Price Action</p>
+<p class="text-on-surface-variant">Learn to read the market's footprint without relying on lagging indicators.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<div>
+<p class="font-bold text-xl">Risk Management Protocol</p>
+<p class="text-on-surface-variant">The core of trading. Protect your capital with professional sizing techniques.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<div>
+<p class="font-bold text-xl">Psychological Blueprint</p>
+<p class="text-on-surface-variant">Master the emotions of fear and greed that kill 90% of trading accounts.</p>
+</div>
+</li>
+</ul>
+<div>
+<a class="inline-flex items-center gap-4 text-primary font-black text-xl hover:gap-6 transition-all group" href="https://wa.me/923437511997">
+                                Start Your Journey Today 
+                                <span class="material-symbols-outlined">east</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-32 bg-white relative">
+<div class="max-w-5xl mx-auto px-8 text-center relative z-10">
+<h2 class="text-5xl md:text-7xl font-extrabold tracking-tighter mb-8">Ready to Scale Your <br><span class="text-primary">Trading Edge?</span></h2>
+<p class="text-xl md:text-2xl text-on-surface-variant mb-12 max-w-2xl mx-auto">
+                    Stop guessing. Start executing. Join the next cohort of the ScaleX Bootcamp and gain access to institutional-level trading insights.
+                </p>
+<div class="flex flex-col md:flex-row justify-center items-center gap-6">
+<a class="w-full md:w-auto px-12 py-6 bg-primary text-on-primary rounded-xl font-bold text-xl shadow-2xl hover:scale-105 active:scale-95 transition-all" href="https://wa.me/923437511997">
+                        Join Bootcamp +923437511997
+                    </a>
+<p class="text-sm font-bold text-primary uppercase tracking-widest">Limited Slots Available</p>
+</div>
+</div>
+<!-- Technical background accents -->
+<div class="absolute top-1/2 left-0 w-full h-[1px] bg-surface-container-highest z-0"></div>
+<div class="absolute top-0 left-1/4 w-[1px] h-full bg-surface-container-highest z-0"></div>
+<div class="absolute top-0 right-1/4 w-[1px] h-full bg-surface-container-highest z-0"></div>
+</section>
+</main>
+<!-- Social Ticker / Proof -->
+<section class="py-16 bg-surface overflow-hidden">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex items-center gap-12 whitespace-nowrap opacity-30 select-none">
+<span class="text-4xl font-black tracking-tighter uppercase">Twitter</span>
+<span class="text-4xl font-black tracking-tighter uppercase text-primary">LinkedIn</span>
+<span class="text-4xl font-black tracking-tighter uppercase">GitHub</span>
+<span class="text-4xl font-black tracking-tighter uppercase text-primary">Behance</span>
+<span class="text-4xl font-black tracking-tighter uppercase">Instagram</span>
+<span class="text-4xl font-black tracking-tighter uppercase text-primary">Dribbble</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-neutral-50 dark:bg-slate-950 w-full py-12">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto px-8">
+<div class="space-y-4">
+<span class="text-lg font-bold text-red-700 dark:text-red-500">ScaleX Shahmeer</span>
+<p class="text-neutral-500 dark:text-neutral-400 font-['Manrope'] text-sm leading-relaxed">&nbsp;DISCLAIMER: We are an Educational Platform/Teachers, We dont ask for investments and we are not financial advisors.
+            </p>
+</div>
+<div>
+<h4 class="text-sm uppercase tracking-widest font-bold mb-6 text-neutral-400">Navigation</h4>
+<ul class="space-y-3 font-['Manrope'] text-sm uppercase tracking-widest">
+<li class=""><a class="text-neutral-500 dark:text-neutral-400 hover:text-red-600 dark:hover:text-red-400 underline-offset-4 hover:underline" href="about.html">About</a></li>
+<li class=""><a class="text-neutral-500 dark:text-neutral-400 hover:text-red-600 dark:hover:text-red-400 underline-offset-4 hover:underline" href="bootcamp.html">Bootcamp</a></li>
+<li class=""><a class="text-neutral-500 dark:text-neutral-400 hover:text-red-600 dark:hover:text-red-400 underline-offset-4 hover:underline" href="free-resources.html">Free Resources</a></li>
+<li class=""><a class="text-neutral-500 dark:text-neutral-400 hover:text-red-600 dark:hover:text-red-400 underline-offset-4 hover:underline lowercase" href="mailto:dyorinquires@gmail.com">dyorinquires@gmail.com</a></li></ul>
+</div>
+<div>
+<h4 class="text-sm uppercase tracking-widest font-bold mb-6 text-neutral-400">Legal</h4>
+<ul class="space-y-3 font-['Manrope'] text-sm uppercase tracking-widest">
+<li class=""><a class="text-neutral-500 dark:text-neutral-400 hover:text-red-600 dark:hover:text-red-400 underline-offset-4 hover:underline" href="#">Privacy Policy</a></li>
+<li class=""><a class="text-neutral-500 dark:text-neutral-400 hover:text-red-600 dark:hover:text-red-400 underline-offset-4 hover:underline" href="#">Terms of Service</a></li>
+<li class=""><a class="text-neutral-500 dark:text-neutral-400 hover:text-red-600 dark:hover:text-red-400 underline-offset-4 hover:underline" href="#">Cookie Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-sm uppercase tracking-widest font-bold mb-6 text-neutral-400">Connect</h4>
+<div class="flex flex-wrap gap-4">
+<a 
+  class="w-10 h-10 bg-surface-container flex items-center justify-center rounded-full text-primary hover:bg-primary hover:text-white transition-all"
+  href="https://mail.google.com/mail/?view=cm&fs=1&to=dyorinquires@gmail.com&su=Hello&body=I%20want%20to%20contact%20you"
+  target="_blank"
+>
+  <span class="material-symbols-outlined text-sm">alternate_email</span>
+</a>
+<a class="w-10 h-10 bg-surface-container flex items-center justify-center rounded-full text-primary hover:bg-primary hover:text-white transition-all" href="https://www.instagram.com/shahmeer_cry?igsh=dHExaWY5YjVqOTMz" rel="noopener noreferrer" target="_blank">
+<svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+<a class="w-10 h-10 bg-surface-container flex items-center justify-center rounded-full text-primary hover:bg-primary hover:text-white transition-all" href="https://www.facebook.com/share/1CsMDXEL6H/" rel="noopener noreferrer" target="_blank">
+<svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"></path></svg>
+</a>
+<a class="w-10 h-10 bg-surface-container flex items-center justify-center rounded-full text-primary hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined text-sm">terminal</span>
+</a>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-12 pt-12 border-t border-neutral-200 dark:border-neutral-800 text-center">
+<p class="font-['Manrope'] text-xs uppercase tracking-widest text-neutral-400">© 2024 ScaleX Shahmeer.&nbsp;</p>
+</div>
+</footer>
+
+
+</body></html>
+
